@@ -1,0 +1,54 @@
+/* ================================================================
+   JN CUSTOM FABRICATION — COLOUR SYSTEM
+   ----------------------------------------------------------------
+   Replace the placeholder hex values below with your approved
+   Pantone hex codes. See COLORS.md for the full reference table.
+
+   ONE change here cascades across the entire website.
+   ================================================================ */
+
+:root {
+  /* ── Brand / Primary ─────────────────────────────────────────── */
+  --color-primary:         #B5893A;   /* Pantone: _____________ */
+  --color-primary-dark:    #8C6820;   /* Pantone: _____________ */
+  --color-accent:          #D4A93C;   /* Pantone: _____________ */
+
+  /* ── Navbar ──────────────────────────────────────────────────── */
+  --color-navbar-bg:       #3D2E0F;   /* Pantone: _____________ */
+  --color-navbar-text:     #F0D98C;   /* Pantone: _____________ */
+  --color-navbar-hover:    #D4A93C;   /* Pantone: _____________ */
+  --color-navbar-border:   #6B4E1A;   /* Pantone: _____________ */
+
+  /* ── Page Backgrounds ────────────────────────────────────────── */
+  --color-bg:              #F5F0E8;   /* Pantone: _____________ */
+  --color-bg-dark:         #2B2B2B;   /* Pantone: _____________ */
+  --color-bg-card:         #FFFFFF;   /* Pantone: _____________ */
+  --color-bg-alt:          #EDE8DE;   /* Pantone: _____________ */
+
+  /* ── Text ────────────────────────────────────────────────────── */
+  --color-text:            #1A1A1A;   /* Pantone: _____________ */
+  --color-text-muted:      #6B6B6B;   /* Pantone: _____________ */
+  --color-text-light:      #F5F0E8;   /* Pantone: _____________ */
+  --color-text-on-dark:    #C9B98A;   /* Pantone: _____________ */
+
+  /* ── UI Elements ─────────────────────────────────────────────── */
+  --color-border:          #D4A93C;   /* Pantone: _____________ */
+  --color-border-light:    #DDD5BF;   /* Pantone: _____________ */
+  --color-divider:         #C9B98A;   /* Pantone: _____________ */
+  --color-hero-overlay:    rgba(28, 20, 5, 0.68);  /* opacity adjustable */
+
+  /* ── Buttons ─────────────────────────────────────────────────── */
+  --color-btn:             #B5893A;   /* Pantone: _____________ */
+  --color-btn-hover:       #D4A93C;   /* Pantone: _____________ */
+  --color-btn-text:        #1A1A1A;   /* Pantone: _____________ */
+  --color-btn-outline:     #D4A93C;   /* Pantone: _____________ */
+
+  /* ── Footer ──────────────────────────────────────────────────── */
+  --color-footer-bg:       #1C1C1C;   /* Pantone: _____________ */
+  --color-footer-text:     #C9B98A;   /* Pantone: _____________ */
+  --color-footer-border:   #3A3A3A;   /* Pantone: _____________ */
+
+  /* ── Gallery / Lightbox ──────────────────────────────────────── */
+  --color-card-border:     #D4A93C;   /* Pantone: _____________ */
+  --color-overlay-bg:      rgba(0, 0, 0, 0.90);  /* lightbox background */
+}
