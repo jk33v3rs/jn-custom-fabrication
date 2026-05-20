@@ -10,7 +10,7 @@ This is a static HTML/CSS/JavaScript website for JN Custom Fabrication. No build
 
 1. **Open the project folder in VS Code**
    ```
-   File → Open Folder → D:\E\JN
+   File → Open Folder → Navigate to folder 
    ```
 
 2. **Install Live Server extension** (if not already installed)
